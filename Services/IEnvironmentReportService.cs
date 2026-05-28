@@ -1,0 +1,7 @@
+namespace StudentPortal.Diagnostics.Services;
+
+public interface IEnvironmentReportService
+{
+    string BuildShortReport();
+    string BuildFullReport();
+}
